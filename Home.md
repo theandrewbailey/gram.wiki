@@ -12,7 +12,8 @@ This was coded on Linux with Netbeans, but that shouldn't matter much.
  2.	page_redirect will direct all your visitors to another place, for example, setting it to http://google.com will direct all your users to Google. Blank will disable.
  3.	page_title and page_tagline should be self-explanatory.
  4.	site_backup is the directory that the blog will try to back itself up to every morning at 1am. Will dump all articles, comments, and content. Make sure to have other copies of this, though.
- 5.	admin_* controls the /riddle.jsp. All of these except admin_door control the passwords that lead you to administration parts. Which one of these you type in determines what page is displayed. Recommended that you change these to long pass phrases, as shown.
+ 5.	admin_* controls the /riddle.jsp. All of these except admin_door control the passwords that lead you to administration parts. Which one of these you type in determines what page is displayed. These are scrypt hashed passwords. You will NEED to change these, because I'm sure as hell not going to tell you what they are.
+  1. I have written and included a small app (libWebsiteTools.CalculateScryptApp) that prompts for passwords and gives scrypt hashes.
  6.	coroner_* are error messages. Most map to HTTP error codes, but a few are internal errors.
  7.	page_* are bits of stuff scattered around the page. You will find these keys referred to in the jsp files, like toilet/WEB-INFhead.jspf, home.jsp, foot.jspf.
  8.	spruce_* is your favorite friend.
@@ -27,4 +28,4 @@ This was coded on Linux with Netbeans, but that shouldn't matter much.
  6.	JNDI Name toiletPS, poolname toiletPU. Click OK.
  7. Build the war, and go to Applications and deploy it.
 4. Point your browser to http://localhost:8080/toilet/riddle.jsp
-5. 
+5. Enter the admin_import password. Upload toiletBlogEngine20130401.zip and the magic words is the admin_magicwords password.
