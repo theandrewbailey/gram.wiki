@@ -2,7 +2,7 @@ This is the blog I've been writing over about 4 years. If you want to toy with i
 
 1. PostgreSQL database.
 2. JDK 7 + Java EE 6.
-3. Glassfish 3.
+3. Glassfish 3 Full Profile. (due to use of EJB timers)
 4. [Jython](http://www.jython.org/), [PostgreSQL JDBC](http://jdbc.postgresql.org/), and [scrypt](http://www.jarvana.com/jarvana/archive-details/com/lambdaworks/scrypt/1.3.1/scrypt-1.3.1.jar) jars. 
 
 This was coded on Linux with Netbeans, but that shouldn't matter much.
